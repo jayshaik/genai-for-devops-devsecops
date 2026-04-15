@@ -144,46 +144,38 @@ Telling the model “Act as a DevOps engineer” changes its reasoning style.
 ## 2.3 Prompt Engineering Strategies
 ### 1. Role Prompting
 Tell the model who it should be.
-
 ### Example
 “Act as a Senior SRE. Analyze the following Kubernetes logs…”
 
 ### 2. Chain‑of‑Thought Prompting
 Ask the model to reason step‑by‑step.
-
 ### Example
 “Explain your reasoning step‑by‑step before giving the final answer.”
 
 ### 3. Context Injection
 Provide relevant information.
-
 ### Example
 “Here is the Terraform plan output. Identify the root cause of the failure.”
 
 ### 4. Constraint‑Based Prompting
 Force structure.
-
 ### Example
 “Respond only in JSON with fields: root_cause, severity, recommendation.”
 
 ### 5. Few‑Shot Prompting
 Give examples of desired output.
-
 ### Example
 Input: log snippet
 Output: structured analysis
 
 ### 6. Error‑Handling Prompts
 Tell the model what to do when unsure.
-
 ### Example
 “If information is missing, ask clarifying questions instead of guessing.”
 
 ### 7. Multi‑Step Task Decomposition
 Break complex tasks into smaller steps.
-
 ### Example
-
 Summarize logs
 Identify anomalie
 Suggest remediation

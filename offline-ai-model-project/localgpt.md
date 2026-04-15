@@ -2,8 +2,8 @@
 This project demonstrates how to run a local Large Language Model (LLM) using the GPT4All Python library. It works fully offline and can generate text, code, YAML, logs, and more.
 
 ## Prerequisites:
-1. Python (3.12.x): Click [here](https://www.python.org/downloads/)
-2. pycharm or any IDE: Click [here](https://www.jetbrains.com/pycharm/download/?section=windows) to download
+1. [Python (3.12.x)](https://www.python.org/downloads/)
+2. [pycharm](https://www.jetbrains.com/pycharm/download/?section=windows)
 
 ## Tools
 1. GPT4ALL: 
@@ -12,7 +12,7 @@ This project demonstrates how to run a local Large Language Model (LLM) using th
 2. Huggingface: 
     AI community where like minded people create/share models and trained for specific purposes.
 
-Note: GPT4ALL uses models that are available in the Huggingface and then runs it on your local desktop/PC.
+**Note:** GPT4ALL uses models that are available in the Huggingface and then runs it on your local desktop/PC.
 
 ## Running in PyCharm
 
@@ -31,7 +31,7 @@ Failed to load llamamodel-mainline-cuda-avxonly.dll: LoadLibraryExW failed with 
 Failed to load llamamodel-mainline-cuda.dll: LoadLibraryExW failed with error 0x7e
  Sure, here's an example of a YAML deployment file for deploying a container on Amazon Elastic Kubernetes Service (EKS):
 
-```
+
 apiVersion: apps/v1
 kind: Deployment
 metadata:
@@ -49,7 +49,7 @@ spec:
  image: mycompany/myapp:latest
  ports:
  - containerPort: 80
-```
+
 
 In this example, the deployment is named `my-app`, and there are three replicas. The selector matches labels on the pods that match `my-app`. The template specifies a Kubernetes configuration, which includes a `containerPort` for the web server to listen on. Finally, the deployment creates a container with the specified image and sets up the necessary networking for the web server to listen on port 80.
 
